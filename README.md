@@ -23,7 +23,6 @@ Soy **César E. Rodríguez**. Llevo más de veinte años entre el código y el d
 | Suburbia | Ecommerce y app de guía de estilo | Más de 4M de usuarios al año |
 | Ford | Bot de WhatsApp para reclutamiento y selección | 3,000 contrataciones para planta de producción |
 | Sodexo | Intranet corporativa | Control, trazabilidad y reportes |
-| Expo Belleza Profesional Puebla | Boletera con códigos QR y lectores en puerta | Control de acceso y aforo |
 | Bárbara Mori · [Amor Infinito AC](https://amorinfinito.org.mx/) | Identidad visual de la fundación | Logotipo e imagen gráfica |
 
 ### Tecnologías
